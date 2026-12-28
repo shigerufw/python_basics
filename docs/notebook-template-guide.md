@@ -22,9 +22,9 @@ Every lesson notebook in `notebooks/` must follow a consistent, beginner-friendl
 - **Official Documentation** link(s) to `https://docs.python.org/3/...`.
 
 ### 2. Concept Explanation & Core Syntax (Markdown + Code)
-- Explain the concept in plain language before showing code.
+- Be **verbose and deeply explanatory**: explain **what** the feature is, **why** it exists and when to use it (vs. alternatives), and **how** it works under the hood (mental models, step-by-step traces).
 - Show the minimal syntax or function signature first.
-- Keep each code cell focused on **one idea** with short, readable output.
+- Keep each code cell focused on **one idea** with short, readable output and prose explaining what happened.
 
 ### 3. Progressive Guided Examples (Markdown + Code)
 - 3–5 examples increasing in realism:

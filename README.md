@@ -4,24 +4,25 @@ A structured, hands-on repository for learning and mastering **Python 3 fundamen
 
 Every notebook focuses on a specific Python concept or built-in/standard-library feature, combining clear explanations, progressive runnable examples, and **2–3 practice exercises** (with solutions) to solidify the knowledge.
 
-- **Primary Reference:** [Official Python 3 Documentation](https://docs.python.org/3/)
+- **Primary References:** [Official Python 3 Documentation](https://docs.python.org/3/) · [Python Land Tutorial](https://python.land/python-tutorial) *(core Python tracks; Data Science is in a separate repo)*
 - **Companion Examples:** [shigerufw/code_snippets](https://github.com/shigerufw/code_snippets)
 
 ---
 
 ## Curriculum Overview
 
-The curriculum is organized into **7 sequential modules** under [`notebooks/`](notebooks/README.md). See [`docs/curriculum.md`](docs/curriculum.md) for the complete lesson-by-lesson syllabus and mapping to the official Python docs and `code_snippets`.
+The curriculum is organized into **8 sequential modules (41 notebooks)** under [`notebooks/`](notebooks/README.md). See [`docs/curriculum.md`](docs/curriculum.md) for the syllabus and [`docs/notebook-creation-plan.md`](docs/notebook-creation-plan.md) for the parallel execution plan.
 
 | Module | Directory | Core Topics |
 |---|---|---|
-| **01. Fundamentals** | `notebooks/01_fundamentals/` | Numbers & arithmetic, strings, indexing & slicing, string formatting (`f-strings`), booleans, variables & types |
-| **02. Data Structures** | `notebooks/02_data_structures/` | Lists, 2D lists, tuples, `namedtuple`, sets, dictionaries, mutability & copying |
-| **03. Control Flow** | `notebooks/03_control_flow/` | Conditionals (`if`/`elif`/`else`), `for` & `while` loops, `for`/`else`, list/dict/set comprehensions |
-| **04. Functions & Functional** | `notebooks/04_functions_and_functional/` | Functions, `*args`/`**kwargs`, LEGB scope, `lambda`, `map`/`filter`/`reduce`, closures, decorators, generators |
-| **05. Object-Oriented** | `notebooks/05_object_oriented/` | Classes & instances, class/static methods, inheritance, dunder methods (`__str__`, `__repr__`), `@property` |
-| **06. Errors & Files** | `notebooks/06_errors_and_files/` | Exceptions (`try`/`except`/`else`/`finally`), EAFP vs LBYL, context managers (`with`), files, CSV, JSON |
-| **07. Modules & Stdlib** | `notebooks/07_modules_and_stdlib/` | Imports & packages, `datetime`, `random`, `itertools`, `re` (regex), `logging`, `sqlite3`, `unittest`, `requests`/`bs4` |
+| **01. Fundamentals** | `notebooks/01_fundamentals/` | Intro/REPL/comments, `print()` & `input()`, variables & mutability, numbers, booleans & operators, strings & slicing, `f-strings` |
+| **02. Data Structures** | `notebooks/02_data_structures/` | Lists, 2D lists, tuples & `namedtuple`, sets & `frozenset`, dictionaries |
+| **03. Control Flow** | `notebooks/03_control_flow/` | Conditionals & `match`/`case`, `for` loops & `range`, `while` loops & `for`/`else`, comprehensions |
+| **04. Functions & Functional** | `notebooks/04_functions_and_functional/` | Functions & docstrings, `*args`/`**kwargs`, LEGB scope, `lambda`/`map`/`filter`/`reduce`, closures & decorators, iterators & generators |
+| **05. Object-Oriented** | `notebooks/05_object_oriented/` | Classes & constructors, class/static methods & `@property`, inheritance & composition, dunder methods & `@dataclass` |
+| **06. Errors & Files** | `notebooks/06_errors_and_files/` | Exceptions & EAFP, files & `pathlib`, context managers (`with`), CSV & JSON |
+| **07. Modules & Stdlib** | `notebooks/07_modules_and_stdlib/` | Modules/packages/imports, virtual environments (`venv`/`pip`/`uv`), `os` & `subprocess`, `datetime` & `random`, `collections` & `itertools`, regex (`re`), `logging` & `unittest` |
+| **08. Concurrency & Practical** | `notebooks/08_concurrency_and_practical/` | GIL & `threading`, `multiprocessing` & `asyncio`, `sqlite3`, web scraping (`requests`/`BeautifulSoup`) |
 
 > **Legacy Notebooks:** Earlier exploratory notebooks from the initial repository upload are preserved in `notebooks/legacy/` and are being progressively refactored into the modular curriculum above.
 
@@ -43,7 +44,11 @@ Every lesson notebook follows the guidelines in [`docs/notebook-template-guide.m
 
 ```text
 python_basics/
-├── .agent/                                # Agentic layer: rules & reusable skills for AI assistants
+├── .agent/                                # Agentic layer: expert agents, rules & skills
+│   ├── agents/
+│   │   ├── coordinator.md                 # Orchestrates parallel waves, reviews & PRs
+│   │   ├── python-expert.md               # Authors verbose, deeply explanatory lesson notebooks
+│   │   └── notebook-reviewer.md           # Audits pedagogy, PEP 8, exercises & execution
 │   ├── rules/
 │   │   ├── git-workflow.md                # Branching & PR guardrails
 │   │   └── notebook-standards.md          # Pedagogical & code-quality standards for notebooks
@@ -57,7 +62,8 @@ python_basics/
 │   ├── sample/                            # Small tracked sample files for File I/O, CSV, JSON lessons
 │   └── output/                            # Git-ignored scratch outputs generated while running notebooks
 ├── docs/
-│   ├── curriculum.md                      # Full syllabus mapped to docs.python.org/3 & code_snippets
+│   ├── curriculum.md                      # Full 8-module syllabus mapped to official docs & references
+│   ├── notebook-creation-plan.md          # Parallel agent execution plan (8 waves, 41 notebooks)
 │   ├── notebook-template-guide.md         # Standard anatomy for every lesson notebook
 │   └── git-workflow.md                    # Branching & Pull Request workflow (main / develop / feature)
 ├── notebooks/
@@ -68,6 +74,7 @@ python_basics/
 │   ├── 05_object_oriented/
 │   ├── 06_errors_and_files/
 │   ├── 07_modules_and_stdlib/
+│   ├── 08_concurrency_and_practical/
 │   ├── legacy/                            # Original notebooks kept for migration reference
 │   └── README.md
 ├── .gitignore

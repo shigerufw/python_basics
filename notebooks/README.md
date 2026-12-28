@@ -1,16 +1,17 @@
 # Notebooks
 
-All learning content in this repository lives here as executable Jupyter Notebooks, organized into **7 progressive modules** following the [Python 3 Official Documentation](https://docs.python.org/3/) and [`shigerufw/code_snippets`](https://github.com/shigerufw/code_snippets).
+All learning content in this repository lives here as executable Jupyter Notebooks, organized into **8 progressive modules (41 lessons)** following the [Python 3 Official Documentation](https://docs.python.org/3/), [Python Land Tutorial](https://python.land/python-tutorial) (excluding Data Science), and [`shigerufw/code_snippets`](https://github.com/shigerufw/code_snippets).
 
 ## Modules
 
-1. `01_fundamentals/` — Numbers, booleans, strings, slicing, formatting, variables & mutability
-2. `02_data_structures/` — Lists, 2D lists, tuples, `namedtuple`, sets, dictionaries
-3. `03_control_flow/` — Conditionals, loops, `for`/`else`, comprehensions
-4. `04_functions_and_functional/` — Functions, LEGB scope, `lambda`, `map`/`filter`/`reduce`, closures, decorators, generators
-5. `05_object_oriented/` — Classes, methods, inheritance, dunder methods, properties
-6. `06_errors_and_files/` — Exceptions, EAFP, context managers, files, CSV, JSON
-7. `07_modules_and_stdlib/` — Imports, `datetime`, `random`, `itertools`, regex, `logging`, `unittest`, `sqlite3`, web scraping
+1. `01_fundamentals/` — Intro/REPL/comments, `print()` & `input()`, variables & mutability, numbers, booleans & operators, strings & slicing, string formatting
+2. `02_data_structures/` — Lists, 2D lists, tuples & `namedtuple`, sets & `frozenset`, dictionaries
+3. `03_control_flow/` — Conditionals & `match`/`case`, `for` loops & `range`, `while` loops & `for`/`else`, comprehensions
+4. `04_functions_and_functional/` — Functions & docstrings, advanced arguments (`*args`/`**kwargs`), LEGB scope, `lambda`/`map`/`filter`/`reduce`, closures & decorators, iterators & generators
+5. `05_object_oriented/` — Classes & constructors, class/static methods & `@property`, inheritance & composition, dunder methods & `@dataclass`
+6. `06_errors_and_files/` — Exceptions & EAFP, files & `pathlib`, context managers (`with`), CSV & JSON
+7. `07_modules_and_stdlib/` — Modules/packages/imports, venvs & package management, `os` & `subprocess`, `datetime` & `random`, `collections` & `itertools`, regex (`re`), `logging` & `unittest`
+8. `08_concurrency_and_practical/` — GIL & `threading`, `multiprocessing` & `asyncio`, `sqlite3`, web scraping (`requests`/`BeautifulSoup`)
 
 ## Legacy Archive
 
