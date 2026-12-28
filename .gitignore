@@ -33,7 +33,12 @@ data/output/*
 *.sqlite3
 *.log
 
-# Local-only third-party AI tool caches (note: .agent/ and AGENTS.md are tracked intentionally)
+# Local agentic layer (kept local, not tracked in Git)
+.agent/
+.agents/
+AGENTS.md
+GEMINI.md
+CLAUDE.md
 .claude/
 .cursor/
 .opencode/

@@ -44,20 +44,6 @@ Every lesson notebook follows the guidelines in [`docs/notebook-template-guide.m
 
 ```text
 python_basics/
-├── .agent/                                # Agentic layer: expert agents, rules & skills
-│   ├── agents/
-│   │   ├── coordinator.md                 # Orchestrates parallel waves, reviews & PRs
-│   │   ├── python-expert.md               # Authors verbose, deeply explanatory lesson notebooks
-│   │   └── notebook-reviewer.md           # Audits pedagogy, PEP 8, exercises & execution
-│   ├── rules/
-│   │   ├── git-workflow.md                # Branching & PR guardrails
-│   │   └── notebook-standards.md          # Pedagogical & code-quality standards for notebooks
-│   └── skills/
-│       ├── create-lesson-notebook/        # Procedure for authoring & verifying a new lesson notebook
-│       │   └── SKILL.md
-│       └── git-pr-workflow/               # Procedure for branching, validating & opening PRs
-│           └── SKILL.md
-├── AGENTS.md                              # Root agent instructions & project map
 ├── data/
 │   ├── sample/                            # Small tracked sample files for File I/O, CSV, JSON lessons
 │   └── output/                            # Git-ignored scratch outputs generated while running notebooks
