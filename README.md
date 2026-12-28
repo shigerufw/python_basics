@@ -11,7 +11,7 @@ Every notebook focuses on a specific Python concept or built-in/standard-library
 
 ## Curriculum Overview
 
-The curriculum is organized into **8 sequential modules (41 notebooks)** under [`notebooks/`](notebooks/README.md). See [`docs/curriculum.md`](docs/curriculum.md) for the syllabus and [`docs/notebook-creation-plan.md`](docs/notebook-creation-plan.md) for the parallel execution plan.
+The curriculum is organized into **8 sequential modules (42 notebooks)** under [`notebooks/`](notebooks/README.md). See [`docs/curriculum.md`](docs/curriculum.md) for the syllabus and [`docs/notebook-creation-plan.md`](docs/notebook-creation-plan.md) for the parallel execution plan.
 
 | Module | Directory | Core Topics |
 |---|---|---|
@@ -21,7 +21,7 @@ The curriculum is organized into **8 sequential modules (41 notebooks)** under [
 | **04. Functions & Functional** | `notebooks/04_functions_and_functional/` | Functions & docstrings, `*args`/`**kwargs`, LEGB scope, `lambda`/`map`/`filter`/`reduce`, closures & decorators, iterators & generators |
 | **05. Object-Oriented** | `notebooks/05_object_oriented/` | Classes & constructors, class/static methods & `@property`, inheritance & composition, dunder methods & `@dataclass` |
 | **06. Errors & Files** | `notebooks/06_errors_and_files/` | Exceptions & EAFP, files & `pathlib`, context managers (`with`), CSV & JSON |
-| **07. Modules & Stdlib** | `notebooks/07_modules_and_stdlib/` | Modules/packages/imports, virtual environments (`venv`/`pip`/`uv`), `os` & `subprocess`, `datetime` & `random`, `collections` & `itertools`, regex (`re`), `logging` & `unittest` |
+| **07. Modules & Stdlib** | `notebooks/07_modules_and_stdlib/` | Modules/packages/imports, virtual environments & `.env` (`venv`/`pip`/`uv`), `Makefile` automation, `os` & `subprocess`, `datetime` & `random`, `collections` & `itertools`, regex (`re`), `logging` & `unittest` |
 | **08. Concurrency & Practical** | `notebooks/08_concurrency_and_practical/` | GIL & `threading`, `multiprocessing` & `asyncio`, `sqlite3`, web scraping (`requests`/`BeautifulSoup`) |
 
 > **Legacy Notebooks:** Earlier exploratory notebooks from the initial repository upload are preserved in `notebooks/legacy/` and are being progressively refactored into the modular curriculum above.
@@ -63,7 +63,7 @@ python_basics/
 │   └── output/                            # Git-ignored scratch outputs generated while running notebooks
 ├── docs/
 │   ├── curriculum.md                      # Full 8-module syllabus mapped to official docs & references
-│   ├── notebook-creation-plan.md          # Parallel agent execution plan (8 waves, 41 notebooks)
+│   ├── notebook-creation-plan.md          # Parallel agent execution plan (8 waves, 42 notebooks)
 │   ├── notebook-template-guide.md         # Standard anatomy for every lesson notebook
 │   └── git-workflow.md                    # Branching & Pull Request workflow (main / develop / feature)
 ├── notebooks/

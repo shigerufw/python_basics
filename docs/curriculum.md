@@ -1,6 +1,6 @@
 # Python Basics Curriculum Syllabus
 
-This syllabus maps every planned lesson notebook (**8 modules, 41 notebooks**) to:
+This syllabus maps every planned lesson notebook (**8 modules, 42 notebooks**) to:
 1. The [Official Python 3 Documentation](https://docs.python.org/3/)
 2. [Python Land Tutorial](https://python.land/python-tutorial) *(excluding Data Science)*
 3. Relevant reference folders in [`shigerufw/code_snippets`](https://github.com/shigerufw/code_snippets)
@@ -89,12 +89,13 @@ Every notebook includes **verbose what/why/how explanations**, **progressive run
 | # | Planned Notebook | Official Python 3 Docs | `python.land` & `code_snippets` | Legacy Reference |
 |---|---|---|---|---|
 | 01 | `01_modules_packages_and_imports.ipynb` | [Modules](https://docs.python.org/3/tutorial/modules.html) | `python.land` (Modules, Packages), `Python-Imports` | `04 - Modulos.ipynb` |
-| 02 | `02_venvs_and_package_management.ipynb` | [Virtual Environments](https://docs.python.org/3/tutorial/venv.html) | `python.land` (Venvs / pip / uv / pyenv) | — |
-| 03 | `03_os_and_subprocess.ipynb` | [`os`](https://docs.python.org/3/library/os.html), [`subprocess`](https://docs.python.org/3/library/subprocess.html) | `python.land` (Operating System, Subprocess) | — |
-| 04 | `04_datetime_and_random.ipynb` | [`datetime`](https://docs.python.org/3/library/datetime.html), [`random`](https://docs.python.org/3/library/random.html) | `Datetime`, `Python-Future-Date`, `Python-Random` | — |
-| 05 | `05_collections_and_itertools.ipynb` | [`collections`](https://docs.python.org/3/library/collections.html), [`itertools`](https://docs.python.org/3/library/itertools.html) | `Combinations-Permutations` | — |
-| 06 | `06_regular_expressions.ipynb` | [`re`](https://docs.python.org/3/library/re.html) | `Python-Regular-Expressions`, `Regular-Expressions` | — |
-| 07 | `07_logging_and_unittest.ipynb` | [`logging`](https://docs.python.org/3/library/logging.html), [`unittest`](https://docs.python.org/3/library/unittest.html) | `Logging-Basics`, `Logging-Advanced`, `Python-Unit-Testing` | — |
+| 02 | `02_venvs_and_package_management.ipynb` | [Virtual Environments](https://docs.python.org/3/tutorial/venv.html) | `python.land` (Venvs / pip / uv / pyenv), `.env` management | — |
+| 03 | `03_makefiles_and_project_automation.ipynb` | — | [Makefile Tutorial](https://makefiletutorial.com/) | — |
+| 04 | `04_os_and_subprocess.ipynb` | [`os`](https://docs.python.org/3/library/os.html), [`subprocess`](https://docs.python.org/3/library/subprocess.html) | `python.land` (Operating System, Subprocess) | — |
+| 05 | `05_datetime_and_random.ipynb` | [`datetime`](https://docs.python.org/3/library/datetime.html), [`random`](https://docs.python.org/3/library/random.html) | `Datetime`, `Python-Future-Date`, `Python-Random` | — |
+| 06 | `06_collections_and_itertools.ipynb` | [`collections`](https://docs.python.org/3/library/collections.html), [`itertools`](https://docs.python.org/3/library/itertools.html) | `Combinations-Permutations` | — |
+| 07 | `07_regular_expressions.ipynb` | [`re`](https://docs.python.org/3/library/re.html) | `Python-Regular-Expressions`, `Regular-Expressions` | — |
+| 08 | `08_logging_and_unittest.ipynb` | [`logging`](https://docs.python.org/3/library/logging.html), [`unittest`](https://docs.python.org/3/library/unittest.html) | `Logging-Basics`, `Logging-Advanced`, `Python-Unit-Testing` | — |
 
 ---
 

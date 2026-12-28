@@ -46,7 +46,7 @@ Every notebook must teach like a patient senior mentor—never a terse cheat-she
 
 ---
 
-## Module-by-Module Execution Plan (8 Waves · 41 Notebooks)
+## Module-by-Module Execution Plan (8 Waves · 42 Notebooks)
 
 ### Wave 1 — Module 01: Fundamentals (`notebooks/01_fundamentals/`)
 - **Branch:** `feat/module-01-fundamentals`
@@ -134,17 +134,18 @@ Every notebook must teach like a patient senior mentor—never a terse cheat-she
 
 ### Wave 7 — Module 07: Modules, Project Structure & Core Stdlib (`notebooks/07_modules_and_stdlib/`)
 - **Branch:** `feat/module-07-modules-and-stdlib`
-- **Suggested Parallel Split:** 4 Python Experts (`01–02`, `03–04`, `05–06`, `07`)
+- **Suggested Parallel Split:** 4 Python Experts (`01–02`, `03–04`, `05–06`, `07–08`)
 
 | Status | File | Detailed Topics Covered | Sources |
 |---|---|---|---|
 | [ ] | `01_modules_packages_and_imports.ipynb` | Modules, packages, `__init__.py`, import styles, `sys.path`, `if __name__ == "__main__":`, circular imports & how to avoid them | `docs.python.org/3/tutorial/modules`, `python.land` (Modules, Packages), `code_snippets/Python-Imports`, `legacy/04 - Modulos.ipynb` |
-| [ ] | `02_venvs_and_package_management.ipynb` | Why virtual environments exist, `python -m venv`, `pip`, `requirements.txt`, `pyproject.toml`, modern tooling overview (`uv`, `pyenv`, `pipx`) | `docs.python.org/3/tutorial/venv`, `python.land` (Venvs / Package Management) |
-| [ ] | `03_os_and_subprocess.ipynb` | `os` & `sys` essentials, environment variables (`os.environ`), running external commands safely with `subprocess.run()` (`capture_output`, `check=True`, avoiding `shell=True`) | `docs.python.org/3/library/subprocess`, `python.land` (Operating System / Subprocess) |
-| [ ] | `04_datetime_and_random.ipynb` | `date`, `time`, `datetime`, `timedelta`, `strftime`/`strptime`, timezone-aware datetimes (`zoneinfo`), `random` vs `secrets` (reproducibility with `seed` vs cryptographic security) | `docs.python.org/3/library/datetime`, `library/random`, `code_snippets/Datetime`, `Python-Future-Date`, `Python-Random` |
-| [ ] | `05_collections_and_itertools.ipynb` | `collections` (`Counter`, `defaultdict`, `deque`, `ChainMap`) and `itertools` (`combinations`, `permutations`, `product`, `chain`, `islice`, `groupby`) | `docs.python.org/3/library/collections`, `library/itertools`, `code_snippets/Combinations-Permutations` |
-| [ ] | `06_regular_expressions.ipynb` | When to use regex (and when string methods suffice), raw strings `r"..."`, character classes, quantifiers, anchors, groups, `re.search`, `re.findall`, `re.sub`, `re.compile` | `docs.python.org/3/library/re`, `code_snippets/Python-Regular-Expressions`, `Regular-Expressions` |
-| [ ] | `07_logging_and_unittest.ipynb` | Why `logging` beats `print()` in production (levels, formatters, handlers), writing unit tests with `unittest.TestCase` (assertions, `setUp`, mocking basics) and `pytest` overview | `docs.python.org/3/library/logging`, `library/unittest`, `code_snippets/Logging-Basics`, `Logging-Advanced`, `Python-Unit-Testing` |
+| [ ] | `02_venvs_and_package_management.ipynb` | Creating & managing isolated environments (`python -m venv`, activate/deactivate, `pip`, `requirements.txt`, `pyproject.toml`, `uv`, `pyenv`, `pipx`, `conda` overview) + `.env` files & environment variables (`os.environ`, `.env.example`, keeping secrets out of Git) | `docs.python.org/3/tutorial/venv`, `python.land` (Venvs / Package Management) |
+| [ ] | `03_makefiles_and_project_automation.ipynb` | Why Makefiles simplify Python workflows, syntax (targets, prerequisites, recipes, tab indentation), variables, `.PHONY` targets, automatic variables (`$@`, `$<`, `$^`), pattern rules, and real-world Python `Makefile` templates (`venv`, `install`, `lint`, `test`, `clean`) | `https://makefiletutorial.com/` |
+| [ ] | `04_os_and_subprocess.ipynb` | `os` & `sys` essentials, environment variables (`os.environ`), running external commands safely with `subprocess.run()` (`capture_output`, `check=True`, avoiding `shell=True`) | `docs.python.org/3/library/subprocess`, `python.land` (Operating System / Subprocess) |
+| [ ] | `05_datetime_and_random.ipynb` | `date`, `time`, `datetime`, `timedelta`, `strftime`/`strptime`, timezone-aware datetimes (`zoneinfo`), `random` vs `secrets` (reproducibility with `seed` vs cryptographic security) | `docs.python.org/3/library/datetime`, `library/random`, `code_snippets/Datetime`, `Python-Future-Date`, `Python-Random` |
+| [ ] | `06_collections_and_itertools.ipynb` | `collections` (`Counter`, `defaultdict`, `deque`, `ChainMap`) and `itertools` (`combinations`, `permutations`, `product`, `chain`, `islice`, `groupby`) | `docs.python.org/3/library/collections`, `library/itertools`, `code_snippets/Combinations-Permutations` |
+| [ ] | `07_regular_expressions.ipynb` | When to use regex (and when string methods suffice), raw strings `r"..."`, character classes, quantifiers, anchors, groups, `re.search`, `re.findall`, `re.sub`, `re.compile` | `docs.python.org/3/library/re`, `code_snippets/Python-Regular-Expressions`, `Regular-Expressions` |
+| [ ] | `08_logging_and_unittest.ipynb` | Why `logging` beats `print()` in production (levels, formatters, handlers), writing unit tests with `unittest.TestCase` (assertions, `setUp`, mocking basics) and `pytest` overview | `docs.python.org/3/library/logging`, `library/unittest`, `code_snippets/Logging-Basics`, `Logging-Advanced`, `Python-Unit-Testing` |
 
 ---
 
