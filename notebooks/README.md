@@ -4,7 +4,14 @@ All learning content in this repository lives here as executable Jupyter Noteboo
 
 ## Modules
 
-1. `01_fundamentals/` — Intro/REPL/comments, `print()` & `input()`, variables & mutability, numbers, booleans & operators, strings & slicing, string formatting
+1. `01_fundamentals/` — **Complete (7/7):**
+   - [`01_python_intro_repl_and_comments.ipynb`](01_fundamentals/01_python_intro_repl_and_comments.ipynb)
+   - [`02_print_and_input.ipynb`](01_fundamentals/02_print_and_input.ipynb)
+   - [`03_variables_types_and_mutability.ipynb`](01_fundamentals/03_variables_types_and_mutability.ipynb)
+   - [`04_numbers_and_arithmetic.ipynb`](01_fundamentals/04_numbers_and_arithmetic.ipynb)
+   - [`05_booleans_and_operators.ipynb`](01_fundamentals/05_booleans_and_operators.ipynb)
+   - [`06_strings_and_slicing.ipynb`](01_fundamentals/06_strings_and_slicing.ipynb)
+   - [`07_string_formatting.ipynb`](01_fundamentals/07_string_formatting.ipynb)
 2. `02_data_structures/` — Lists, 2D lists, tuples & `namedtuple`, sets & `frozenset`, dictionaries
 3. `03_control_flow/` — Conditionals & `match`/`case`, `for` loops & `range`, `while` loops & `for`/`else`, comprehensions
 4. `04_functions_and_functional/` — Functions & docstrings, advanced arguments (`*args`/`**kwargs`), LEGB scope, `lambda`/`map`/`filter`/`reduce`, closures & decorators, iterators & generators
