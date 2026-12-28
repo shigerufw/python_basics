@@ -1,6 +1,6 @@
 # Python Basics Curriculum Syllabus
 
-This syllabus maps every planned lesson notebook (**8 modules, 42 notebooks**) to:
+This syllabus maps every planned lesson notebook (**9 modules, 46 notebooks**) to:
 1. The [Official Python 3 Documentation](https://docs.python.org/3/)
 2. [Python Land Tutorial](https://python.land/python-tutorial) *(excluding Data Science)*
 3. Relevant reference folders in [`shigerufw/code_snippets`](https://github.com/shigerufw/code_snippets)
@@ -107,3 +107,14 @@ Every notebook includes **verbose what/why/how explanations**, **progressive run
 | 02 | `02_multiprocessing_and_asyncio.ipynb` | [`multiprocessing`](https://docs.python.org/3/library/multiprocessing.html), [`asyncio`](https://docs.python.org/3/library/asyncio.html) | `python.land` (Multiprocessing) | — |
 | 03 | `03_sqlite_databases.ipynb` | [`sqlite3`](https://docs.python.org/3/library/sqlite3.html) | `Python-SQLite` | — |
 | 04 | `04_web_scraping_requests_bs4.ipynb` | — | `BeautifulSoup` | `01 - Requests  - BS4 - lxml.ipynb` |
+
+---
+
+## Module 09 — Other Topics: APIs Mastery (`notebooks/09_other_topics/`)
+
+| # | Planned Notebook | Official Python 3 Docs | Additional References | Legacy Reference |
+|---|---|---|---|---|
+| 01 | `01_apis_http_methods_and_status_codes.ipynb` | [`http.server`](https://docs.python.org/3/library/http.server.html), [`http.HTTPStatus`](https://docs.python.org/3/library/http.html#http.HTTPStatus) | `requests`, REST & HTTP design | — |
+| 02 | `02_apis_authentication_and_protocols.ipynb` | [`hmac`](https://docs.python.org/3/library/hmac.html), [`base64`](https://docs.python.org/3/library/base64.html), [`hashlib`](https://docs.python.org/3/library/hashlib.html) | OAuth 2.0, JWT, HMAC webhooks, REST/GraphQL/gRPC/WebSockets | — |
+| 03 | `03_apis_pagination_and_incremental_sync.ipynb` | [`urllib.parse`](https://docs.python.org/3/library/urllib.parse.html), [`datetime`](https://docs.python.org/3/library/datetime.html) | Offset vs. Cursor pagination, Watermark incremental sync | — |
+| 04 | `04_apis_resilience_rate_limits_and_serving.ipynb` | [`http.server`](https://docs.python.org/3/library/http.server.html), [`uuid`](https://docs.python.org/3/library/uuid.html), [`random`](https://docs.python.org/3/library/random.html) | Timeouts, `429` backoff + jitter, Idempotency keys, DLQ, API serving | — |

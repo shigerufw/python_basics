@@ -1,6 +1,6 @@
 # Notebooks
 
-All learning content in this repository lives here as executable Jupyter Notebooks, organized into **8 progressive modules (42/42 complete & verified)** following the [Python 3 Official Documentation](https://docs.python.org/3/), [Python Land Tutorial](https://python.land/python-tutorial) (excluding Data Science), [Makefile Tutorial](https://makefiletutorial.com/), and [`shigerufw/code_snippets`](https://github.com/shigerufw/code_snippets).
+All learning content in this repository lives here as executable Jupyter Notebooks, organized into **9 progressive modules (46/46 complete & verified)** following the [Python 3 Official Documentation](https://docs.python.org/3/), [Python Land Tutorial](https://python.land/python-tutorial) (excluding Data Science), [Makefile Tutorial](https://makefiletutorial.com/), and [`shigerufw/code_snippets`](https://github.com/shigerufw/code_snippets).
 
 ---
 
@@ -61,6 +61,12 @@ All learning content in this repository lives here as executable Jupyter Noteboo
 2. [`02_multiprocessing_and_asyncio.ipynb`](08_concurrency_and_practical/02_multiprocessing_and_asyncio.ipynb)
 3. [`03_sqlite_databases.ipynb`](08_concurrency_and_practical/03_sqlite_databases.ipynb)
 4. [`04_web_scraping_requests_bs4.ipynb`](08_concurrency_and_practical/04_web_scraping_requests_bs4.ipynb)
+
+## Module 09 — Other Topics: APIs Mastery (`09_other_topics/` · 4/4 Complete)
+1. [`01_apis_http_methods_and_status_codes.ipynb`](09_other_topics/01_apis_http_methods_and_status_codes.ipynb)
+2. [`02_apis_authentication_and_protocols.ipynb`](09_other_topics/02_apis_authentication_and_protocols.ipynb)
+3. [`03_apis_pagination_and_incremental_sync.ipynb`](09_other_topics/03_apis_pagination_and_incremental_sync.ipynb)
+4. [`04_apis_resilience_rate_limits_and_serving.ipynb`](09_other_topics/04_apis_resilience_rate_limits_and_serving.ipynb)
 
 ---
 

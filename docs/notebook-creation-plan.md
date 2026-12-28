@@ -46,7 +46,7 @@ Every notebook must teach like a patient senior mentor—never a terse cheat-she
 
 ---
 
-## Module-by-Module Execution Plan (8 Waves · 42 Notebooks)
+## Module-by-Module Execution Plan (9 Waves · 46 Notebooks)
 
 ### Wave 1 — Module 01: Fundamentals (`notebooks/01_fundamentals/`)
 - **Branch:** `feat/module-01-fundamentals`
@@ -159,6 +159,19 @@ Every notebook must teach like a patient senior mentor—never a terse cheat-she
 | [x] | `02_multiprocessing_and_asyncio.ipynb` | Bypassing the GIL with `multiprocessing` & `ProcessPoolExecutor`, cooperative multitasking with `asyncio` (`async def`, `await`, `asyncio.gather`), choosing the right model | `docs.python.org/3/library/multiprocessing`, `library/asyncio`, `python.land` (Multiprocessing) |
 | [x] | `03_sqlite_databases.ipynb` | Embedded SQL with `sqlite3`, `:memory:` & file databases, parameterized queries (preventing SQL injection), transactions with `with conn:`, CRUD operations | `docs.python.org/3/library/sqlite3`, `code_snippets/Python-SQLite` |
 | [x] | `04_web_scraping_requests_bs4.ipynb` | HTTP requests with `requests` (status codes, headers, timeouts, error handling), parsing HTML with `BeautifulSoup` & `lxml` (CSS selectors, `find`/`find_all`), ethical scraping & offline HTML fixtures so execution is 100% deterministic | `code_snippets/BeautifulSoup`, `legacy/01 - Requests  - BS4 - lxml.ipynb` |
+
+---
+
+### Wave 9 — Module 09: Other Topics — APIs Mastery (`notebooks/09_other_topics/`)
+- **Branch:** `feat/modules-02-through-08`
+- **Suggested Parallel Split:** 4 Python Experts (`01`, `02`, `03`, `04`)
+
+| Status | File | Detailed Topics Covered | Sources |
+|---|---|---|---|
+| [x] | `01_apis_http_methods_and_status_codes.ipynb` | Request–Response & URL anatomy, live local `ThreadingHTTPServer` mock REST API, CRUD (`GET`/`POST`/`PUT`/`PATCH`/`DELETE`), Safe vs. Idempotent, HTTP status codes (`401` vs `403`, `400` vs `422`), response classifier | `docs.python.org/3/library/http.server`, `requests` |
+| [x] | `02_apis_authentication_and_protocols.ipynb` | Authentication vs. Authorization, API Keys, HTTP Basic Auth (Base64), Bearer/JWT anatomy & expiry, OAuth 2.0 Client Credentials flow, HMAC-SHA256 webhook verification (`hmac.compare_digest`), REST vs. GraphQL vs. gRPC vs. WebSockets vs. Webhooks vs. Polling | `docs.python.org/3/library/hmac`, `base64`, `hashlib`, `requests` |
+| [x] | `03_apis_pagination_and_incremental_sync.ipynb` | Why APIs paginate, Offset/Limit pagination & live-data drift pitfall, Cursor/Keyset pagination with lazy generators (`max_pages`/`seen_cursors`), filtering, watermark-based incremental sync (`updated_since`) & idempotent upserts | `docs.python.org/3/library/urllib.parse`, `datetime`, `requests` |
+| [x] | `04_apis_resilience_rate_limits_and_serving.ipynb` | Timeouts `(connect, read)`, retryable vs. non-retryable status codes, rate limits (`429`/`Retry-After`), exponential backoff + full jitter, `Idempotency-Key` safe retries, Dead-Letter Queues (DLQ), building & serving JSON APIs (`http.server` + FastAPI conceptual blueprint), debugging checklist | `docs.python.org/3/library/http.server`, `uuid`, `random`, `requests` |
 
 ---
 
